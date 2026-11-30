@@ -112,5 +112,5 @@ Python · pandas · NumPy · Matplotlib · seaborn · Jupyter
 
 ## Author
 
-**Eduardo Zarate** — Eduardo Zarate 
+**Eduardo Zarate** — Data Analyst
 
