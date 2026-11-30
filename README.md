@@ -112,4 +112,5 @@ Python · pandas · NumPy · Matplotlib · seaborn · Jupyter
 
 ## Author
 
-**Eduardo Zarate** — Mechatronics Engineer transitioning into data analysis, with a background in industrial instrumentation.
+**Eduardo Zarate** — Eduardo Zarate 
+
